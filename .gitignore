@@ -1,0 +1,37 @@
+
+# KiCad 10 local project settings
+*.kicad_prl
+
+# Lock files
+~*.lck
+*.lck
+
+# Automatic backups and autosaves
+*-backups/
+*.bak
+_autosave-*
+autosave/
+.autosave/
+
+# Local history
+.history/
+
+# Footprint cache
+fp-info-cache
+
+# Export and backup directories (case insensitive)
+[Ee][Xx][Pp][Oo][Rr][Tt]*/
+[Bb][Aa][Cc][Kk][Uu][Pp]*/
+
+# Manufacturing output directories
+[Gg]erber*/
+[Jj][Ll][Cc][Pp][Cc][Bb]/
+[Ff]abrication/
+[Mm]anufacturing/
+[Pp]roduction/
+Export/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
