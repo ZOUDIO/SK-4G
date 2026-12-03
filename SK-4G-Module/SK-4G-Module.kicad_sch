@@ -502,7 +502,7 @@
 				)
 			)
 		)
-		(property "Contacts" ""
+		(property "Height" ""
 			(at 66.04 93.98 90)
 			(hide yes)
 			(show_name no)
@@ -513,7 +513,7 @@
 				)
 			)
 		)
-		(property "Gender" ""
+		(property "Color" ""
 			(at 66.04 93.98 90)
 			(hide yes)
 			(show_name no)
@@ -524,7 +524,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" ""
+		(property "Configuration" ""
 			(at 66.04 93.98 90)
 			(hide yes)
 			(show_name no)
@@ -535,7 +535,7 @@
 				)
 			)
 		)
-		(property "Mounting Type" ""
+		(property "Forward Voltage" ""
 			(at 66.04 93.98 90)
 			(hide yes)
 			(show_name no)
@@ -546,40 +546,7 @@
 				)
 			)
 		)
-		(property "Partnumber 2" ""
-			(at 66.04 93.98 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Pitch" ""
-			(at 66.04 93.98 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Shrouding" ""
-			(at 66.04 93.98 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage Rating" ""
+		(property "Sensitivity" ""
 			(at 66.04 93.98 90)
 			(hide yes)
 			(show_name no)
@@ -669,7 +636,7 @@
 				)
 			)
 		)
-		(property "Contacts" ""
+		(property "Height" ""
 			(at 66.04 88.9 90)
 			(hide yes)
 			(show_name no)
@@ -680,7 +647,7 @@
 				)
 			)
 		)
-		(property "Gender" ""
+		(property "Color" ""
 			(at 66.04 88.9 90)
 			(hide yes)
 			(show_name no)
@@ -691,7 +658,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" ""
+		(property "Configuration" ""
 			(at 66.04 88.9 90)
 			(hide yes)
 			(show_name no)
@@ -702,7 +669,7 @@
 				)
 			)
 		)
-		(property "Mounting Type" ""
+		(property "Forward Voltage" ""
 			(at 66.04 88.9 90)
 			(hide yes)
 			(show_name no)
@@ -713,40 +680,7 @@
 				)
 			)
 		)
-		(property "Partnumber 2" ""
-			(at 66.04 88.9 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Pitch" ""
-			(at 66.04 88.9 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Shrouding" ""
-			(at 66.04 88.9 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage Rating" ""
+		(property "Sensitivity" ""
 			(at 66.04 88.9 90)
 			(hide yes)
 			(show_name no)
@@ -836,7 +770,7 @@
 				)
 			)
 		)
-		(property "Contacts" ""
+		(property "Height" ""
 			(at 66.04 99.06 90)
 			(hide yes)
 			(show_name no)
@@ -847,7 +781,7 @@
 				)
 			)
 		)
-		(property "Gender" ""
+		(property "Color" ""
 			(at 66.04 99.06 90)
 			(hide yes)
 			(show_name no)
@@ -858,7 +792,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" ""
+		(property "Configuration" ""
 			(at 66.04 99.06 90)
 			(hide yes)
 			(show_name no)
@@ -869,7 +803,7 @@
 				)
 			)
 		)
-		(property "Mounting Type" ""
+		(property "Forward Voltage" ""
 			(at 66.04 99.06 90)
 			(hide yes)
 			(show_name no)
@@ -880,40 +814,7 @@
 				)
 			)
 		)
-		(property "Partnumber 2" ""
-			(at 66.04 99.06 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Pitch" ""
-			(at 66.04 99.06 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Shrouding" ""
-			(at 66.04 99.06 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage Rating" ""
+		(property "Sensitivity" ""
 			(at 66.04 99.06 90)
 			(hide yes)
 			(show_name no)
@@ -1003,7 +904,7 @@
 				)
 			)
 		)
-		(property "Contacts" ""
+		(property "Height" ""
 			(at 66.04 104.14 90)
 			(hide yes)
 			(show_name no)
@@ -1014,7 +915,7 @@
 				)
 			)
 		)
-		(property "Gender" ""
+		(property "Color" ""
 			(at 66.04 104.14 90)
 			(hide yes)
 			(show_name no)
@@ -1025,7 +926,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" ""
+		(property "Configuration" ""
 			(at 66.04 104.14 90)
 			(hide yes)
 			(show_name no)
@@ -1036,7 +937,7 @@
 				)
 			)
 		)
-		(property "Mounting Type" ""
+		(property "Forward Voltage" ""
 			(at 66.04 104.14 90)
 			(hide yes)
 			(show_name no)
@@ -1047,40 +948,7 @@
 				)
 			)
 		)
-		(property "Partnumber 2" ""
-			(at 66.04 104.14 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Pitch" ""
-			(at 66.04 104.14 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Shrouding" ""
-			(at 66.04 104.14 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage Rating" ""
+		(property "Sensitivity" ""
 			(at 66.04 104.14 90)
 			(hide yes)
 			(show_name no)

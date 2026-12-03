@@ -50,10 +50,16 @@
         "silk_text_thickness": 0.1,
         "silk_text_upright": false,
         "zones": {
-          "min_clearance": 0.5
+          "min_clearance": 0.2
         }
       },
-      "diff_pair_dimensions": [],
+      "diff_pair_dimensions": [
+        {
+          "gap": 0.0,
+          "via_gap": 0.0,
+          "width": 0.0
+        }
+      ],
       "drc_exclusions": [],
       "meta": {
         "version": 2
@@ -124,7 +130,7 @@
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 0.0,
+        "min_clearance": 0.15,
         "min_connection": 0.0,
         "min_copper_edge_clearance": 0.5,
         "min_groove_width": 0.0,
@@ -136,8 +142,8 @@
         "min_silk_clearance": 0.0,
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,
-        "min_through_hole_diameter": 0.3,
-        "min_track_width": 0.2,
+        "min_through_hole_diameter": 0.25,
+        "min_track_width": 0.15,
         "min_via_annular_width": 0.1,
         "min_via_diameter": 0.5,
         "solder_mask_to_copper_clearance": 0.0,
@@ -187,7 +193,10 @@
           "td_width_to_size_filter_ratio": 0.9
         }
       ],
-      "track_widths": [],
+      "track_widths": [
+        0.0,
+        0.15
+      ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
           "corner_radius_percentage": 80,
@@ -214,7 +223,16 @@
           "spacing": 0.6
         }
       },
-      "via_dimensions": [],
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        },
+        {
+          "diameter": 0.5,
+          "drill": 0.25
+        }
+      ],
       "zones_allow_external_fillets": false
     },
     "ipc2581": {
@@ -439,7 +457,7 @@
       "label_dangling": "error",
       "label_multiple_wires": "warning",
       "lib_symbol_issues": "warning",
-      "lib_symbol_mismatch": "warning",
+      "lib_symbol_mismatch": "ignore",
       "missing_bidi_pin": "warning",
       "missing_input_pin": "warning",
       "missing_power_pin": "error",
@@ -450,7 +468,7 @@
       "no_connect_dangling": "warning",
       "pin_not_connected": "error",
       "pin_not_driven": "error",
-      "pin_to_pin": "warning",
+      "pin_to_pin": "error",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
       "similar_label_and_power": "warning",
@@ -479,7 +497,7 @@
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.2,
+        "clearance": 0.1,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -531,20 +549,475 @@
       "ref_range_delimiter": "",
       "string_delimiter": "\""
     },
-    "bom_presets": [],
+    "bom_presets": [
+      {
+        "exclude_dnp": false,
+        "fields_ordered": [
+          {
+            "group_by": false,
+            "label": "Reference",
+            "name": "Reference",
+            "show": true
+          },
+          {
+            "group_by": true,
+            "label": "Value",
+            "name": "Value",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Datasheet",
+            "name": "Datasheet",
+            "show": true
+          },
+          {
+            "group_by": true,
+            "label": "Footprint",
+            "name": "Footprint",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Qty",
+            "name": "${QUANTITY}",
+            "show": true
+          },
+          {
+            "group_by": true,
+            "label": "DNP",
+            "name": "${DNP}",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Ciss",
+            "name": "Ciss",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Color",
+            "name": "Color",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Configuration",
+            "name": "Configuration",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Core Material",
+            "name": "Core Material",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Current Rating",
+            "name": "Current Rating",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "DCR",
+            "name": "DCR",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Forward Voltage",
+            "name": "Forward Voltage",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Height",
+            "name": "Height",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Inductance",
+            "name": "Inductance",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Operating Temperature",
+            "name": "Operating Temperature",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Output Current",
+            "name": "Output Current",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Package",
+            "name": "Package",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Power Rating",
+            "name": "Power Rating",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Qg",
+            "name": "Qg",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Resistance",
+            "name": "Resistance",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Saturation Current",
+            "name": "Saturation Current",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Shielding",
+            "name": "Shielding",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Temperature Coefficient",
+            "name": "Temperature Coefficient",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Tolerance",
+            "name": "Tolerance",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Type",
+            "name": "Type",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Vdss",
+            "name": "Vdss",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Voltage",
+            "name": "Voltage",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Description",
+            "name": "Description",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "#",
+            "name": "${ITEM_NUMBER}",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Manufacturer",
+            "name": "Manufacturer",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Partnumber",
+            "name": "Partnumber",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Capacitance",
+            "name": "Capacitance",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Exclude from BOM",
+            "name": "${EXCLUDE_FROM_BOM}",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "Exclude from Board",
+            "name": "${EXCLUDE_FROM_BOARD}",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "Size",
+            "name": "Size",
+            "show": true
+          }
+        ],
+        "filter_string": "",
+        "group_symbols": true,
+        "include_excluded_from_bom": false,
+        "name": "all",
+        "sort_asc": true,
+        "sort_field": "Reference"
+      },
+      {
+        "exclude_dnp": true,
+        "fields_ordered": [
+          {
+            "group_by": false,
+            "label": "Qty",
+            "name": "${QUANTITY}",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Reference",
+            "name": "Reference",
+            "show": true
+          },
+          {
+            "group_by": true,
+            "label": "Value",
+            "name": "Value",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Datasheet",
+            "name": "Datasheet",
+            "show": false
+          },
+          {
+            "group_by": true,
+            "label": "Footprint",
+            "name": "Footprint",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Ciss",
+            "name": "Ciss",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "Color",
+            "name": "Color",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "Configuration",
+            "name": "Configuration",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "Core Material",
+            "name": "Core Material",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "Current Rating",
+            "name": "Current Rating",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "DCR",
+            "name": "DCR",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "Forward Voltage",
+            "name": "Forward Voltage",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "Height",
+            "name": "Height",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "Inductance",
+            "name": "Inductance",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "Operating Temperature",
+            "name": "Operating Temperature",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "Output Current",
+            "name": "Output Current",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "Package",
+            "name": "Package",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Power Rating",
+            "name": "Power Rating",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "Qg",
+            "name": "Qg",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "Resistance",
+            "name": "Resistance",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "Saturation Current",
+            "name": "Saturation Current",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "Shielding",
+            "name": "Shielding",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "Temperature Coefficient",
+            "name": "Temperature Coefficient",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Tolerance",
+            "name": "Tolerance",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Type",
+            "name": "Type",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Vdss",
+            "name": "Vdss",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Voltage",
+            "name": "Voltage",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Description",
+            "name": "Description",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "#",
+            "name": "${ITEM_NUMBER}",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "Manufacturer",
+            "name": "Manufacturer",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Partnumber",
+            "name": "Partnumber",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Capacitance",
+            "name": "Capacitance",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Exclude from BOM",
+            "name": "${EXCLUDE_FROM_BOM}",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "Exclude from Board",
+            "name": "${EXCLUDE_FROM_BOARD}",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "Size",
+            "name": "Size",
+            "show": false
+          },
+          {
+            "group_by": true,
+            "label": "DNP",
+            "name": "${DNP}",
+            "show": true
+          }
+        ],
+        "filter_string": "",
+        "group_symbols": true,
+        "include_excluded_from_bom": false,
+        "name": "cap",
+        "sort_asc": true,
+        "sort_field": "Reference"
+      }
+    ],
     "bom_settings": {
-      "exclude_dnp": false,
+      "exclude_dnp": true,
       "fields_ordered": [
-        {
-          "group_by": false,
-          "label": "Reference",
-          "name": "Reference",
-          "show": true
-        },
         {
           "group_by": false,
           "label": "Qty",
           "name": "${QUANTITY}",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Reference",
+          "name": "Reference",
           "show": true
         },
         {
@@ -554,21 +1027,9 @@
           "show": true
         },
         {
-          "group_by": true,
-          "label": "DNP",
-          "name": "${DNP}",
-          "show": true
-        },
-        {
-          "group_by": true,
-          "label": "Exclude from BOM",
-          "name": "${EXCLUDE_FROM_BOM}",
-          "show": true
-        },
-        {
-          "group_by": true,
-          "label": "Exclude from Board",
-          "name": "${EXCLUDE_FROM_BOARD}",
+          "group_by": false,
+          "label": "Datasheet",
+          "name": "Datasheet",
           "show": true
         },
         {
@@ -578,364 +1039,148 @@
           "show": true
         },
         {
-          "group_by": false,
-          "label": "Datasheet",
-          "name": "Datasheet",
+          "group_by": true,
+          "label": "DNP",
+          "name": "${DNP}",
           "show": true
-        },
-        {
-          "group_by": false,
-          "label": "Arrow Price/Stock",
-          "name": "Arrow Price/Stock",
-          "show": false
         },
         {
           "group_by": false,
           "label": "Capacitance",
           "name": "Capacitance",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
           "label": "Ciss",
           "name": "Ciss",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
           "label": "Color",
           "name": "Color",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
           "label": "Configuration",
           "name": "Configuration",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Contacts",
-          "name": "Contacts",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
           "label": "Core Material",
           "name": "Core Material",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
           "label": "Current Rating",
           "name": "Current Rating",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "DATASHEET_URL",
-          "name": "DATASHEET_URL",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
           "label": "DCR",
           "name": "DCR",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Dominant Wavelength",
-          "name": "Dominant Wavelength",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Footprints",
-          "name": "Footprints",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
           "label": "Forward Voltage",
           "name": "Forward Voltage",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Gender",
-          "name": "Gender",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
           "label": "Height",
           "name": "Height",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
           "label": "Inductance",
           "name": "Inductance",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Luminosity",
-          "name": "Luminosity",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "MANUFACTURER",
-          "name": "MANUFACTURER",
           "show": true
-        },
-        {
-          "group_by": false,
-          "label": "MAXIMUM_PACKAGE_HEIGHT",
-          "name": "MAXIMUM_PACKAGE_HEIGHT",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "MPN",
-          "name": "MPN",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Manufacturer 1",
-          "name": "Manufacturer 1",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Manufacturer 2",
-          "name": "Manufacturer 2",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Manufacturer_1",
-          "name": "Manufacturer_1",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Manufacturer_Name",
-          "name": "Manufacturer_Name",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Manufacturer_Part_Number",
-          "name": "Manufacturer_Part_Number",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Memory",
-          "name": "Memory",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Mounting Type",
-          "name": "Mounting Type",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Mouser Part Number",
-          "name": "Mouser Part Number",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Mouser Price/Stock",
-          "name": "Mouser Price/Stock",
-          "show": false
         },
         {
           "group_by": false,
           "label": "Operating Temperature",
           "name": "Operating Temperature",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
           "label": "Output Current",
           "name": "Output Current",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Output Voltage",
-          "name": "Output Voltage",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "PARTREV",
-          "name": "PARTREV",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
           "label": "Package",
           "name": "Package",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Partnumber 1",
-          "name": "Partnumber 1",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Partnumber 2",
-          "name": "Partnumber 2",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Partnumber_1",
-          "name": "Partnumber_1",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Pitch",
-          "name": "Pitch",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
           "label": "Power Rating",
           "name": "Power Rating",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
           "label": "Qg",
           "name": "Qg",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
           "label": "Resistance",
           "name": "Resistance",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "SOURCE_URL",
-          "name": "SOURCE_URL",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "STANDARD",
-          "name": "STANDARD",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
           "label": "Saturation Current",
           "name": "Saturation Current",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
           "label": "Shielding",
           "name": "Shielding",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Shrouding",
-          "name": "Shrouding",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Sim.Device",
-          "name": "Sim.Device",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Sim.Pins",
-          "name": "Sim.Pins",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Sim.Type",
-          "name": "Sim.Type",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Supply Voltage",
-          "name": "Supply Voltage",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Symbols",
-          "name": "Symbols",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
           "label": "Temperature Coefficient",
           "name": "Temperature Coefficient",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
           "label": "Tolerance",
           "name": "Tolerance",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Turns Ratio",
-          "name": "Turns Ratio",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
           "label": "Type",
           "name": "Type",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
           "label": "Vdss",
           "name": "Vdss",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
           "label": "Voltage",
           "name": "Voltage",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Voltage Rating",
-          "name": "Voltage Rating",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Arrow Part Number",
-          "name": "Arrow Part Number",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
@@ -951,9 +1196,9 @@
         },
         {
           "group_by": false,
-          "label": "SNAPEDA_PACKAGE_ID",
-          "name": "SNAPEDA_PACKAGE_ID",
-          "show": false
+          "label": "Manufacturer",
+          "name": "Manufacturer",
+          "show": true
         },
         {
           "group_by": false,
@@ -963,17 +1208,95 @@
         },
         {
           "group_by": false,
+          "label": "Exclude from BOM",
+          "name": "${EXCLUDE_FROM_BOM}",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Exclude from Board",
+          "name": "${EXCLUDE_FROM_BOARD}",
+          "show": false
+        },
+        {
+          "group_by": false,
           "label": "Size",
           "name": "Size",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Forward Current",
+          "name": "Forward Current",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sensitivity",
+          "name": "Sensitivity",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Exclude from Simulation",
+          "name": "${EXCLUDE_FROM_SIM}",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Turns Ratio",
+          "name": "Turns Ratio",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Partnumber 1",
+          "name": "Partnumber 1",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Footprints",
+          "name": "Footprints",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Reverse Standoff Votlage",
+          "name": "Reverse Standoff Votlage",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer 1",
+          "name": "Manufacturer 1",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Response Time",
+          "name": "Response Time",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Breaking Capacity",
+          "name": "Breaking Capacity",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Symbols",
+          "name": "Symbols",
           "show": false
         }
       ],
       "filter_string": "",
       "group_symbols": true,
-      "include_excluded_from_bom": true,
+      "include_excluded_from_bom": false,
       "name": "",
       "sort_asc": true,
-      "sort_field": "Reference"
+      "sort_field": "${QUANTITY}"
     },
     "bus_aliases": {},
     "connection_grid_size": 50.0,
@@ -1016,7 +1339,7 @@
         "uuid": "fd94e147-1599-4b56-b370-f8cdb972e2c0"
       }
     ],
-    "used_designators": "",
+    "used_designators": "SW2",
     "variants": []
   },
   "sheets": [
