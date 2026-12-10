@@ -32,7 +32,8 @@
         "plot_drawing_sheet": true,
         "show_hop_over": false,
         "use_background_color": true,
-        "variant_name": ""
+        "variant_name": "",
+        "variant_names": []
       },
       "type": "sch_export_plot_pdf"
     },
@@ -99,7 +100,6 @@
           "Symbols",
           "Temperature Coefficient",
           "Tolerance",
-          "Turns Ratio",
           "Type",
           "Voltage",
           "Voltage Rating",
@@ -108,16 +108,12 @@
           "Arrow Price/Stock",
           "Breakdown Voltage",
           "Clamping Voltage",
-          "Color",
-          "Configuration",
           "Contacts",
           "Core Material",
           "Current Rating",
           "Capacitance",
           "Dominant Wavelength",
           "Footprints",
-          "Forward Voltage",
-          "Height",
           "Inductance",
           "Luminosity",
           "Manufacturer 1",
@@ -188,7 +184,6 @@
           "__Symbols",
           "__Temperature Coefficient",
           "__Tolerance",
-          "__Turns Ratio",
           "__Type",
           "__Voltage",
           "__Voltage Rating",
@@ -197,16 +192,12 @@
           "__Arrow Price/Stock",
           "__Breakdown Voltage",
           "__Clamping Voltage",
-          "__Color",
-          "__Configuration",
           "__Contacts",
           "__Core Material",
           "__Current Rating",
           "__Capacitance",
           "__Dominant Wavelength",
           "__Footprints",
-          "__Forward Voltage",
-          "__Height",
           "__Inductance",
           "__Luminosity",
           "__Manufacturer 1",
@@ -327,7 +318,8 @@
         "subtract_solder_mask_from_silk": false,
         "use_drill_origin": false,
         "use_protel_file_extension": false,
-        "use_x2_format": true
+        "use_x2_format": true,
+        "variant": ""
       },
       "type": "pcb_export_gerbers"
     },
@@ -381,6 +373,7 @@
       "settings": {
         "board_only": false,
         "board_outlines_chaining_epsilon": 0.01,
+        "component_filter": "",
         "cut_vias_in_body": false,
         "description": "",
         "export_board_body": true,
@@ -391,11 +384,14 @@
         "export_soldermask": false,
         "export_tracks": false,
         "export_zones": false,
+        "extra_pad_thickness": true,
         "fill_all_vias": false,
         "format": "step",
         "fuse_shapes": false,
+        "has_user_origin": false,
         "include_dnp": false,
         "include_unspecified": true,
+        "net_filter": "",
         "occt_format": 0,
         "optimize_step": true,
         "output_filename": "${Project_name}-STEP-${Project_revision}.step",
@@ -407,8 +403,10 @@
         "use_pcb_center_origin": false,
         "user_origin.x": 153.85,
         "user_origin.y": 100.9,
+        "variant": "",
         "vrml_model_dir": "",
-        "vrml_relative_paths": false
+        "vrml_relative_paths": false,
+        "vrml_units": "m"
       },
       "type": "pcb_export_3d"
     },
@@ -423,25 +421,25 @@
         "format": "png",
         "height": 1080,
         "light_bottom_intensity": [
-          0.0,
-          0.0,
-          0.0
+          0.25,
+          0.25,
+          0.25
         ],
         "light_camera_intensity": [
-          0.0,
-          0.0,
-          0.0
+          0.25,
+          0.25,
+          0.25
         ],
         "light_side_elevation": 60,
         "light_side_intensity": [
-          0.5,
-          0.5,
-          0.5
+          0.25,
+          0.25,
+          0.25
         ],
         "light_top_intensity": [
-          0.0,
-          0.0,
-          0.0
+          0.25,
+          0.25,
+          0.25
         ],
         "output_filename": "Render/${Project_name}-top-${Project_revision}.png",
         "pan_x": 0.0,
@@ -452,7 +450,7 @@
         "pivot_y": 0.0,
         "pivot_z": 0.0,
         "post_process": false,
-        "preset": "",
+        "preset": "follow_pcb_editor",
         "procedural_textures": false,
         "quality": "basic",
         "rotation_x": 0.0,
@@ -460,8 +458,9 @@
         "rotation_z": 0.0,
         "side": "top",
         "use_board_stackup_colors": true,
+        "variant": "",
         "width": 1920,
-        "zoom": 1.0
+        "zoom": 1.5
       },
       "type": "pcb_render"
     },
@@ -476,25 +475,25 @@
         "format": "png",
         "height": 1080,
         "light_bottom_intensity": [
-          0.0,
-          0.0,
-          0.0
+          0.25,
+          0.25,
+          0.25
         ],
         "light_camera_intensity": [
-          0.0,
-          0.0,
-          0.0
+          0.25,
+          0.25,
+          0.25
         ],
         "light_side_elevation": 60,
         "light_side_intensity": [
-          0.5,
-          0.5,
-          0.5
+          0.25,
+          0.25,
+          0.25
         ],
         "light_top_intensity": [
-          0.0,
-          0.0,
-          0.0
+          0.25,
+          0.25,
+          0.25
         ],
         "output_filename": "Render/${Project_name}-bottom-${Project_revision}.png",
         "pan_x": 0.0,
@@ -505,7 +504,7 @@
         "pivot_y": 0.0,
         "pivot_z": 0.0,
         "post_process": false,
-        "preset": "",
+        "preset": "follow_pcb_editor",
         "procedural_textures": false,
         "quality": "basic",
         "rotation_x": 0.0,
@@ -513,8 +512,9 @@
         "rotation_z": 0.0,
         "side": "bottom",
         "use_board_stackup_colors": true,
+        "variant": "",
         "width": 1920,
-        "zoom": 1.0
+        "zoom": 1.5
       },
       "type": "pcb_render"
     }
