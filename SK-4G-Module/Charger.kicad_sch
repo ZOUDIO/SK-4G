@@ -6901,7 +6901,7 @@
 		)
 		(uuid "d345f8e7-cd51-441d-a6b9-bc6093eaebde")
 	)
-	(text "Undervoltage threshold:\nRising: 11.85 V\nFalling: 10.61 V"
+	(text "Undervoltage threshold (Ip 0.7 uA, Ih 1.55 uA):\nRising: 11.57 V\nFalling: 10.56 V"
 		(exclude_from_sim no)
 		(at 71.12 240.03 0)
 		(effects
@@ -10942,7 +10942,7 @@
 				)
 			)
 		)
-		(property "Description" "RES 100K 1% 0603"
+		(property "Description" "RES 523K 1% 0603"
 			(at 58.42 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -10975,7 +10975,7 @@
 				)
 			)
 		)
-		(property "Resistance" "100k"
+		(property "Resistance" "523k"
 			(at 58.42 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -11041,7 +11041,7 @@
 				)
 			)
 		)
-		(property "Partnumber" "RC0603FR-07100KL"
+		(property "Partnumber" "RC0603FR-07523KL"
 			(at 58.42 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -13061,7 +13061,7 @@
 				)
 			)
 		)
-		(property "Description" "RES 11K3 1% 0603"
+		(property "Description" "RES 59K 1% 0603"
 			(at 58.42 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -13094,7 +13094,7 @@
 				)
 			)
 		)
-		(property "Resistance" "11k3"
+		(property "Resistance" "59k"
 			(at 58.42 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -13160,7 +13160,7 @@
 				)
 			)
 		)
-		(property "Partnumber" "RC0603FR-0711K3L"
+		(property "Partnumber" "RC0603FR-0759KL"
 			(at 58.42 233.68 0)
 			(hide yes)
 			(show_name no)
