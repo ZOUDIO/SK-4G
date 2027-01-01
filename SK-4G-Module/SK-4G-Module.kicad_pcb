@@ -13366,7 +13366,7 @@
 				)
 			)
 		)
-		(property "Value" "11k3"
+		(property "Value" "59k"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -13389,7 +13389,7 @@
 				)
 			)
 		)
-		(property "Description" "RES 11K3 1% 0603"
+		(property "Description" "RES 59K 1% 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -13413,7 +13413,7 @@
 				)
 			)
 		)
-		(property "Resistance" "11k3"
+		(property "Resistance" "59k"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13504,7 +13504,7 @@
 				)
 			)
 		)
-		(property "Partnumber" "RC0603FR-0711K3L"
+		(property "Partnumber" "RC0603FR-0759KL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -30686,7 +30686,7 @@
 				)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "523k"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -30709,7 +30709,7 @@
 				)
 			)
 		)
-		(property "Description" "RES 100K 1% 0603"
+		(property "Description" "RES 523K 1% 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -30733,7 +30733,7 @@
 				)
 			)
 		)
-		(property "Resistance" "100k"
+		(property "Resistance" "523k"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -30824,7 +30824,7 @@
 				)
 			)
 		)
-		(property "Partnumber" "RC0603FR-07100KL"
+		(property "Partnumber" "RC0603FR-07523KL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -56546,7 +56546,7 @@
 			)
 		)
 	)
-	(gr_text "PROX-"
+	(gr_text "PROX+"
 		(at 157.2 130.2 0)
 		(layer "F.SilkS")
 		(uuid "41f47d5c-7e79-4668-a22a-fe5c5bd3331c")
@@ -56570,7 +56570,7 @@
 			)
 		)
 	)
-	(gr_text "PROX+"
+	(gr_text "PROX-"
 		(at 170.4 130.2 0)
 		(layer "F.SilkS")
 		(uuid "90c34593-e026-4425-b1ea-fa702e6f55ee")
